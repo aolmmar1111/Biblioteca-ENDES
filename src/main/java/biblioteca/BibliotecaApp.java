@@ -86,6 +86,10 @@ public class BibliotecaApp {
                 paginasLibro = sc.nextInt();
                 sc.nextLine();
 
+                Usuario usuario = new Usuario(nombreUsuario, edadUsuario, usuarioSancionado);
+                Libro libro = new Libro(codigoLibro, categoriaLibro, paginasLibro);
+                SolicitudPrestamo solicitudPrestamo = new SolicitudPrestamo(usuario, libro);
+
                 if (nombreUsuario == "") {
                     incidencias.add("El nombre esta vacio.");
                 }
