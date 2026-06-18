@@ -176,7 +176,7 @@ public class BibliotecaApp {
                 }
 
                 if (diasRetraso > 0) {
-                    ultimaMulta = diasRetraso + MULTA_DIARIA;
+                    ultimaMulta = diasRetraso * MULTA_DIARIA;
                 }
 
                 if (diasRetraso > 10) {
