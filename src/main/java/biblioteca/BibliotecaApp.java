@@ -242,7 +242,7 @@ public class BibliotecaApp {
                     System.out.println("Nombre largo detectado.");
                 }
 
-                if (codigoLibro.substring(0, 3).equals("LIB")) {
+                if (codigoLibro.startsWith("LIB")) {
                     System.out.println("Codigo con prefijo correcto.");
                 }
 
