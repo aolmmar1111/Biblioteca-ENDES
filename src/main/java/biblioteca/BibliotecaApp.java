@@ -150,7 +150,7 @@ public class BibliotecaApp {
                     mensajeFinal = "Usuario demasiado mayor para libros infantiles.";
                 }
 
-                if (usuarioSancionado = true) {
+                if (usuarioSancionado) {
                     prestamoPermitido = false;
                     mensajeFinal = "Usuario sancionado. Prestamo denegado.";
                 }
